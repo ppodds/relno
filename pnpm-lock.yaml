@@ -131,8 +131,8 @@ importers:
   packages/relno:
     dependencies:
       date-and-time:
-        specifier: ^3.0.3
-        version: 3.0.3
+        specifier: ^4.10.0
+        version: 4.10.0
       peggy:
         specifier: ^3.0.2
         version: 3.0.2
@@ -5373,8 +5373,9 @@ packages:
     engines: {node: '>=8'}
     dev: true
 
-  /date-and-time@3.0.3:
-    resolution: {integrity: sha512-CmHCeTixc3KA5pcLTVs9JCFhmJMFTBsmSsgHnNed4YDNw9yUOrjjRn3zALy8eMgqmTO+4U8k5jl1peC7IoezfA==}
+  /date-and-time@4.10.0:
+    resolution: {integrity: sha512-yK2WJ8jBLwb2L9gtz8JLBJwSXK9GTdla6RT2t3g85ZOGpiAMKEZXp+Sa2yqJ4xLnhabfE0pVPt2xAXqGSFm+rA==}
+    engines: {node: '>=18'}
     dev: false
 
   /dateformat@3.0.3:
